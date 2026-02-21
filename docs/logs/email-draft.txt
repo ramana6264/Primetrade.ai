@@ -1,0 +1,30 @@
+Subject: Frontend Developer Task
+
+To: saami@primetrade.ai; nagasai@primetrade.ai; chetan@primetrade.ai
+CC: sonika@primetrade.ai
+
+Hello Team,
+
+Please find my completed Frontend Developer Task submission.
+
+Candidate: <YOUR_NAME>
+GitHub Repository: <PASTE_GITHUB_REPO_URL>
+Portfolio/Resume: <PASTE_LINK>
+
+Project Summary:
+- Full-stack scalable web app (React + Express + MongoDB)
+- JWT authentication (signup/login/logout) with protected dashboard
+- Profile fetch/update and Task CRUD with search/filter
+- Security: bcrypt password hashing, JWT middleware, request validation, centralized error handling
+
+Included Deliverables:
+- Source code (frontend + backend)
+- Postman collection: docs/postman_collection.json
+- Setup + scalability notes: README.md
+- Runtime logs: docs/logs/run-log-2026-02-21.txt
+
+Thank you for your time and consideration.
+
+Best regards,
+<YOUR_NAME>
+<PHONE>

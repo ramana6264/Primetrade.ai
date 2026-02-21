@@ -1,0 +1,23 @@
+# Run from project root: c:\github\intern_ship\primetrade-assignment
+
+# 1) Create a new empty repo in GitHub, then paste its URL below
+# Example: https://github.com/yourname/primetrade-assignment.git
+
+# 2) Add remote
+git remote add origin <PASTE_GITHUB_REPO_URL>
+
+# 3) Verify remote
+git remote -v
+
+# 4) Stage all files
+git add .
+
+# 5) Commit
+git commit -m "Complete PrimeTrade frontend assignment"
+
+# 6) Push
+# If branch is main:
+git push -u origin main
+
+# If branch is master:
+# git push -u origin master

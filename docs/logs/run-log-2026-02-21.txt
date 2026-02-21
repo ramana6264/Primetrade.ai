@@ -1,0 +1,40 @@
+PrimeTrade Assignment - Runtime Log
+Date: 2026-02-21
+
+Environment
+- OS: Windows
+- Workspace: c:\github\intern_ship\primetrade-assignment
+
+Server Processes
+- Frontend command: npm run dev (client)
+- Backend command: npm run dev (server)
+
+Health Checks
+1) Backend health endpoint
+Command:
+try { (Invoke-WebRequest -Uri http://localhost:5000/health -UseBasicParsing).Content } catch { $_.Exception.Message }
+Output:
+{"status":"ok"}
+
+2) Frontend HTTP status
+Command:
+try { (Invoke-WebRequest -Uri http://localhost:5173 -UseBasicParsing).StatusCode } catch { $_.Exception.Message }
+Output:
+200
+
+Observed Runtime Output Snippets
+- Backend terminal output:
+GET /health 200 2.191 ms - 15
+
+Notes
+- A previous backend start attempt failed due to placeholder MONGO_URI; fixed to mongodb://127.0.0.1:27017/primetrade_assignment
+- Current state confirms frontend and backend are both reachable locally.
+
+Shutdown Confirmation
+- Action: Stopped frontend and backend background terminals.
+- Backend post-stop check:
+	try { (Invoke-WebRequest -Uri http://localhost:5000/health -UseBasicParsing).StatusCode } catch { $_.Exception.Message }
+	Output: Unable to connect to the remote server
+- Frontend post-stop check:
+	try { (Invoke-WebRequest -Uri http://localhost:5173 -UseBasicParsing).StatusCode } catch { $_.Exception.Message }
+	Output: Unable to connect to the remote server

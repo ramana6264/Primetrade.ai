@@ -1,0 +1,20 @@
+PrimeTrade Assignment - Submission Checklist
+
+[ ] Push latest code to GitHub repository (commands in docs/logs/github-push-commands.txt)
+[x] Include README with setup, API list, and scalability notes
+[x] Include Postman collection (docs/postman_collection.json)
+[x] Attach runtime log file (docs/logs/run-log-2026-02-21.txt)
+[x] Include portfolio/resume link in email body (template in docs/logs/email-draft.txt)
+[x] Optional hosting notes prepared (docs/logs/hosting-options.txt)
+
+Quick push command:
+powershell -ExecutionPolicy Bypass -File .\intern_ship\primetrade-assignment\push-only-this-project.ps1 -RemoteUrl "<PASTE_GITHUB_REPO_URL>" -Branch "main"
+
+Email recipients:
+- saami@primetrade.ai
+- nagasai@primetrade.ai
+- chetan@primetrade.ai
+CC:
+- sonika@primetrade.ai
+Subject:
+- Frontend Developer Task
